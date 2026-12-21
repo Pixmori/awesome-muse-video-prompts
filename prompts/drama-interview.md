@@ -22,6 +22,10 @@ By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, verti
 
 By [@gillesguerraz](https://x.com/gillesguerraz/status/2133648217438847404) — Muse Video 2. Note the deliberately blank SUBJECT: field; the author left information out so the model "directs" the performance itself. 30s single continuous shot.
 
+<img src="../assets/gillesguerraz-casting.webp" width="480" alt="Still from @gillesguerraz's video">
+
+_Still from the original post by [@gillesguerraz](https://x.com/gillesguerraz/status/2133648217438847404); watch the full video there._
+
 ```
 DURATION: 30 seconds, single continuous shot, no cuts.
 SUBJECT:

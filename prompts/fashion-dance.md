@@ -22,6 +22,10 @@ By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, verti
 
 By [@nuruk_log](https://x.com/nuruk_log/status/2134531475659985198) — recreates an ad in Muse Video 2. Save the post's two images and upload in order: 1. portrait (model + jacket), 2. triptych (layout + lighting). Settings: 12s, 16:9, sound on.
 
+<img src="../assets/nuruk-log-leather-jacket.png" width="480" alt="Still from @nuruk_log's video">
+
+_Still from the original post by [@nuruk_log](https://x.com/nuruk_log/status/2134531475659985198); watch the full video there._
+
 ```
 Create a 12-second, 16:9 luxury outerwear film with synchronized sound. Use @Image1 for the same adult model, blunt black bob, freckles, black leather jacket, single silver snap and straight zipper throughout. Use @Image2 for the three-panel layout and lighting. Each panel is a separate moving camera angle on the same woman. Only the center shows her face.
 

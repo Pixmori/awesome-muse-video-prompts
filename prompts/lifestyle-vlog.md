@@ -30,7 +30,7 @@ By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, verti
 
 By [@venturetwins](https://x.com/venturetwins/status/2133638554358313070) — written from [@gokayfem](https://x.com/gokayfem/status/2133503846487846987)'s guide; author reports a 30s video cost $1.20 and took about a minute to generate. Vertical handheld iPhone one-take.
 
-<img src="../assets/venturetwins-wrong-dog.webp" width="270" alt="Still from @venturetwins' video">
+<img src="../assets/venturetwins-wrong-dog.png" width="270" alt="Still from @venturetwins' video">
 
 _Still from the original post by [@venturetwins](https://x.com/venturetwins/status/2133638554358313070); watch the full video there._
 
