@@ -30,6 +30,10 @@ By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, verti
 
 By [@venturetwins](https://x.com/venturetwins/status/2133638554358313070) — written from [@gokayfem](https://x.com/gokayfem/status/2133503846487846987)'s guide; author reports a 30s video cost $1.20 and took about a minute to generate. Vertical handheld iPhone one-take.
 
+<img src="../assets/venturetwins-wrong-dog.webp" width="270" alt="Still from @venturetwins' video">
+
+_Still from the original post by [@venturetwins](https://x.com/venturetwins/status/2133638554358313070); watch the full video there._
+
 ```
 An unguarded thirty seconds of real life. Candid iPhone footage with the specificity and immediacy of a genuinely funny family video that was never intended to go viral. A woman in her mid-twenties is filming her dad arriving home from the dog groomer because she wants to capture their family dog's ridiculously expensive new haircut. Her dad, Steve, 61, slightly overweight, faded navy polo shirt tucked into khaki shorts, reading glasses hanging from his collar, is coming up the driveway with a freshly groomed, medium-sized caramel Australian labradoodle wearing a little blue patterned bandana. He has unknowingly brought home someone else's dog. The daughter is behind the camera. Suburban Northern California. American English.
 
