@@ -17,3 +17,21 @@ By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, verti
 ```
 30-second vertical 9:16 photorealistic dance video in a sunlit dance studio with mirrors. A young woman in casual streetwear performs a short hip-hop routine. 0-5s: She counts in, 'Five, six, seven, eight,' and starts moving. 5-22s: Clean, rhythmic choreography with natural body weight, hair movement, and slight sweat on her forehead. 22-30s: She finishes with a confident pose, laughs, and walks toward the camera. Realistic motion blur on fast moves, natural breathing, studio echo, no extra limbs, no morphing hands, no text overlay.
 ```
+
+## Luxury outerwear triptych (leather jacket)
+
+By [@nuruk_log](https://x.com/nuruk_log/status/2134531475659985198) — recreates an ad in Muse Video 2. Save the post's two images and upload in order: 1. portrait (model + jacket), 2. triptych (layout + lighting). Settings: 12s, 16:9, sound on.
+
+```
+Create a 12-second, 16:9 luxury outerwear film with synchronized sound. Use @Image1 for the same adult model, blunt black bob, freckles, black leather jacket, single silver snap and straight zipper throughout. Use @Image2 for the three-panel layout and lighting. Each panel is a separate moving camera angle on the same woman. Only the center shows her face.
+
+0-2s. Open full-screen on the black leather shoulder in motion. A streak of silver light races along the curved seam. On the first bass hit, two vertical cuts snap open to reveal the triptych from @Image2.
+
+2-6s. Left, track the leather grain. Center, she turns sharply over her shoulder and locks eyes with the lens. Her bob swings, then settles. Right, she takes one step away, seen from behind. Keep the panel edges crisp and still.
+
+6-9s. The center panel pushes the others off screen. Match cut from the glint in her eye to the silver collar snap. Pull back to the waist-up pose in @Image1 as she squares her shoulders.
+
+9-12s. Hold her gaze for one beat. She pivots past the lens. Her shoulder fills the frame, matching the opening seam, light and direction of movement for a seamless loop.
+
+Cool ivory studio, deep blacks, tactile leather, natural skin, fine film grain. Original minimal 120 BPM runway beat, dry metallic clicks on cuts, soft leather creak on the turn. No speech, vocals, text, logos or face morphing.
+```
