@@ -93,3 +93,40 @@ _Still from the original post by [@RonRauwerda](https://x.com/RonRauwerda/status
 ```
 Photorealistic UGC ad video, shot on an iPhone front camera in a bright bathroom with natural window light. A woman in her late 20s with natural skin, visible pores and slight redness on her cheeks speaks directly to the camera like a real customer. [0:00-0:07] She says, 'I have rosacea and I've tried every foundation, but they all look cakey on me.' [0:07-0:15] She holds up a small glass bottle of foundation, pumps a small amount onto the back of her hand and shows the texture. [0:15-0:25] She applies it to one cheek with her fingers and blends it in, showing how it covers redness while still looking like real skin. [0:25-0:30] She smiles and says, 'It looks like my skin, just better. I'm obsessed.' Realistic lip sync, natural facial expressions, slight handheld shake, DO NOT USE CAPTIONS, no subtitles, no text overlay, no watermark, no beauty filter.
 ```
+
+## Before/after transformation UGC (MMA)
+
+By [@chrisonss](https://x.com/chrisonss/status/2134352487024849005) — Muse Image 2 reference + Muse Video 2; author says everything is 100% AI and cost $0. Vertical 9:16, 11.9s.
+
+<img src="../assets/chrisonss-mma-before-after.jpg" width="270" alt="Still from @chrisonss' video">
+
+_Still from the original post by [@chrisonss](https://x.com/chrisonss/status/2134352487024849005); watch the full video there._
+
+```
+=== VIDEO & REFERENCE CONSISTENCY ===
+Vertical 9:16 ultra-realistic iPhone video, 11.9 seconds, 30 FPS. Authentic TikTok-style front-facing selfie video, slight handheld shake, natural indoor lighting, realistic skin texture, visible pores, no beauty filter, no AI gloss. The same woman from the reference image: same face, same long straight dark-brown hair, same skin tone, same body proportions. Keep her identity and facial features 100% consistent throughout. She must look like a real person filming herself, not a model or influencer.
+=== SETTING ===
+Plain bedroom / apartment room, beige walls, tiled floor, wooden door in the background, cardboard boxes stacked on one side. Ordinary lived-in room, not a gym, not a studio. Natural daylight from a window. No ring light, no professional setup.
+=== OUTFIT ===
+Oversized washed-black crewneck sweatshirt, loose and slightly wrinkled, sleeves pushed up a little. Black shorts barely visible under the sweatshirt hem. Bare legs, bare feet. No makeup look, natural bare skin, small gold hoop earrings.
+=== CAMERA & FRAMING ===
+Front-facing iPhone camera held at arm's length, slightly above eye level, angled down. She leans slightly toward the camera. Medium shot from mid-thigh up. Her extended arm holding the phone is visible on the right side of frame. Slight natural handheld movement throughout, never perfectly still.
+=== TIMELINE / ACTION ===
+0.0–2.5s: She stands in the room holding the phone selfie-style, looking directly into the lens with a calm, slightly serious expression. Small white text overlay centered on her torso reads: "Before MMA vs". She barely moves, just slight breathing and micro head movements, like posing for a before photo.
+2.5–4.0s: She slowly raises her free hand and makes a small beckoning / "come here" gesture toward the camera, curling her fingers, inviting the viewer closer. Expression stays neutral, confident.
+4.0–5.5s: She steps closer to the camera and leans in. The frame tightens on her upper body and face. She keeps eye contact with the lens the whole time.
+5.5–7.0s: Quick transition moment — a fast whip / blur as she moves, like a TikTok outfit-change transition. The image briefly blurs with motion.
+7.0–11.9s: After the transition she is in the SAME room, SAME outfit, SAME camera angle, but her body is now noticeably more athletic and muscular: defined arms, broader shoulders, visible muscle tone in her legs, stronger jawline posture, more confident stance. She flexes subtly, rolls her shoulders back, and smirks slightly at the camera. White text overlay now reads: "After MMA". She holds the pose with small natural movements until the end.
+=== AUDIO / DIALOGUE ===
+Natural room ambience, slight echo of a tiled room, fabric rustle as she moves. No music, or very faint trending TikTok audio in the background at low volume. She speaks in a casual, slightly breathy female voice with a light Latina accent, close to the phone mic:
+At ~1s, softly: "This was me before MMA..."
+At ~7.5s, more confident, with a small laugh: "...and this is me after. Same girl, just stronger."
+Lip sync must match the dialogue exactly. Voice sounds like a real phone recording, not studio quality.
+=== TEXT OVERLAYS ===
+Clean white sans-serif TikTok-style text, centered on torso, with subtle drop shadow:
+"Before MMA vs" from 0.0s to 5.5s.
+"After MMA" from 7.0s to 11.9s.
+No other text, no logos, no watermarks.
+=== REALISM RULES ===
+Photorealistic skin with natural imperfections, flyaway hairs, slight sweatshirt wrinkles and fabric texture. Realistic hand anatomy, five fingers, natural nail shape. No morphing, no face distortion during the transition — the change is in body muscle definition and posture only, face stays identical. No cartoon look, no CGI smoothness, no plastic skin. Lighting and shadows stay consistent with the room. The video must be indistinguishable from a real TikTok selfie video.
+```

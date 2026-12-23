@@ -61,3 +61,33 @@ PERFORMANCE RULES: Her line is always exactly "It was you.", in English, with ac
 
 CONSTRAINTS: NO camera movement or cuts; NO exaggerated or theatrical expressions; NO crying with falling tears; NO changes in hair, makeup, earrings or clothing between emotions; NO face morphing or identity drift; NO lighting changes; NO on-screen text or subtitles; NO background music; NO extra dialogue beyond "It was you."
 ```
+
+## Soap-opera drama ad (lip balm)
+
+By [@RonRauwerda](https://x.com/RonRauwerda/status/2133539659674423381) — 30s vertical 9:16 drama ad from one prompt, native audio, burned-in subtitles.
+
+<img src="../assets/ronrauwerda-soap-drama-ad.jpg" width="270" alt="Still from @RonRauwerda's video">
+
+_Still from the original post by [@RonRauwerda](https://x.com/RonRauwerda/status/2133539659674423381); watch the full video there._
+
+```
+Vertical 9:16 scripted TV drama scene, soap opera / reality-drama style, 30 seconds, native audio, multi-shot with cinematic cuts. Looks like a scene from a primetime drama series women watch: shot on a cinema camera with shallow depth of field, smooth stabilized camera, slow push-ins on faces, soft flattering lighting, rich warm color grade, realistic skin texture with natural wrinkles, no beauty filter, no AI gloss. Burned-in white subtitles with black outline at the bottom, matching every spoken line exactly, lowercase casual style.
+
+SETTING: An elegant upscale garden party at a beautiful suburban home, golden-hour light, string lights, a table with wine glasses and appetizers, blurred guests mingling in the background. Two women in their late 40s/early 50s, both attractive, well-dressed, realistic middle-aged women, not models.
+
+CHARACTERS:
+WOMAN A (the antagonist): sleek blonde bob, navy blazer, holding a glass of red wine, polished, smug, fake-sweet smile.
+WOMAN B (the protagonist): soft brown wavy hair, cream blouse, natural makeup, warm and likeable, slightly tired look at first.
+
+TIMELINE:
+0-6s: Medium two-shot. Woman A looks Woman B up and down with a fake concerned smile and says sweetly: "oh carol, you look so tired. is everything okay at home?" Subtitle matches.
+6-11s: Close-up on Woman B. She smiles politely but her eyes flicker with hurt. She replies: "i'm fine, diane. just been busy." Subtitle matches.
+11-16s: Close-up on Woman A, leaning in, whispering with a smirk: "you know, there's no shame in a little... help. at our age." She gestures vaguely at her own face. Subtitle matches.
+16-21s: Close-up on Woman B. A beat. She calmly takes a small lip balm tube from her clutch, applies it slowly and confidently while holding eye contact. Her lips look naturally fuller and glossy. She smiles, unbothered.
+21-27s: Woman B, warm and pointed, says: "i don't need help, diane. i just needed better lip balm." Subtitle matches. Camera slow push-in on her confident smile.
+27-30s: Reaction shot: Woman A's smug smile falters, she takes an awkward sip of wine, speechless. Cut to Woman B walking away gracefully into the party, golden light. End.
+
+AUDIO: Natural party ambience, soft background chatter, clinking glasses, gentle dramatic piano underscore like a TV drama, clear dialogue recorded like a TV production, realistic mature female voices, perfect lip sync.
+
+RULES: Photorealistic, consistent faces and outfits across all shots, natural hand anatomy, the lip balm tube is plain and unbranded with no logo or readable text, no watermarks, no extra text besides the subtitles, no morphing, no distorted faces, no cartoon look. Must look like a real scene from a television drama series.
+```

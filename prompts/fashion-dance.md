@@ -39,3 +39,15 @@ Create a 12-second, 16:9 luxury outerwear film with synchronized sound. Use @Ima
 
 Cool ivory studio, deep blacks, tactile leather, natural skin, fine film grain. Original minimal 120 BPM runway beat, dry metallic clicks on cuts, soft leather creak on the turn. No speech, vocals, text, logos or face morphing.
 ```
+
+## Ancient-Chinese snow scene (first-frame reference)
+
+By [@heiwwwwww](https://x.com/heiwwwwww/status/2135291775841624364) — "A memory of first snow, six hundred years ago!" Uses a supplied still as the exact opening frame; Mandarin dialogue with burned-in Chinese subtitles.
+
+<img src="../assets/heiwwwwww-snow-pines.jpg" width="480" alt="Still from @heiwwwwww's video">
+
+_Still from the original post by [@heiwwwwww](https://x.com/heiwwwwww/status/2135291775841624364); watch the full video there._
+
+```
+Use the supplied still as the precise opening frame: an extreme close-up of a young ancient-Chinese woman in a snowy pine forest — jet-black hair combed smooth with a white jade hairpin and gold tassel ornament, pale luminous skin with a few snowflakes melting on her cheek, amber-brown eyes glistening, soft rose-red lips slightly parted, one slender hand raised to her cheek, deep crimson embroidered robe with white fur-trimmed cuffs, snow-covered pine trunks blurred behind her. Vertical composition, cinematic shallow depth of field, cold blue-white winter light with a faint warm rim light on her hair. She holds still for a beat, breath visible in the cold air, then slowly lowers her hand and turns her head over her shoulder toward camera, eyes meeting the lens; as she turns, the falling snow swirls around her in a gentle spiral, her long black hair and red sleeve flowing in slow motion, snowflakes catching the light like tiny crystals. Camera slowly pulls back from extreme close-up to a medium shot, revealing more of the snowy pine forest and her full crimson robe, while she completes a slow graceful turn, skirt and sleeves billowing, snow spiraling upward around her like winter turning with her. Photorealistic skin texture, individual snowflakes, realistic fabric embroidery and fur trim, natural hair movement, no beauty filter, no AI gloss, no morphing, consistent face and outfit throughout. She speaks softly in Mandarin, gentle and wistful, close to the microphone: "六百年了，这场雪……还是当年的样子。" Burned-in white Chinese subtitles with subtle shadow at the bottom matching the line exactly. Audio: quiet winter forest ambience, soft wind through pines, faint crunch of snow, delicate guzheng notes in the background, clear soft female voice, perfect lip sync. No logos, no watermarks, no extra text.
+```

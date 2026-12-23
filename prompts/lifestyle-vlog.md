@@ -50,3 +50,15 @@ Live sound: dog tags jingling, nails clicking against concrete, a distant lawn m
 
 Steve is a fundamentally sweet, competent man having an extremely embarrassing afternoon. His concern gradually shifts from defending himself to feeling terrible for the dog. Underplay everything. No exaggerated double takes, no deliberate comedic timing, no knowing smiles at the camera. The dog behaves like a real dog throughout, with no anthropomorphic reactions. Natural motion, ordinary exposure, no slow motion, titles, subtitles, logos or camera interface.
 ```
+
+## Family dinner chair prank (one take)
+
+By [@EZheng66099](https://x.com/EZheng66099/status/2134049941597352057) — prompt shared in the author's reply under the post. One continuous shot, no cuts, vertical phone video.
+
+<img src="../assets/ezheng66099-family-dinner.jpg" width="270" alt="Still from @EZheng66099's video">
+
+_Still from the original post by [@EZheng66099](https://x.com/EZheng66099/status/2134049941597352057); watch the full video there._
+
+```
+PROMPT: In one continuous shot, no cuts, a candid vertical phone video of an American family at dinnertime. A six-year-old girl with brown pigtails and a yellow T-shirt sits facing us in the only visible chair, absorbed in her pink phone. Her dad, a big guy in a faded navy tee, is at the kitchen counter behind her. As he turns with a plate of spaghetti, a small hand reaches in from the left and quietly pulls the girl's chair out from under her — she stays seated in mid-air, still scrolling, unaware. Dad carries the plate over, sits down in the now-empty space beside her, and drops straight to the floor with a thud, spaghetti flying. The girl doesn't look up. He stares at her, stunned, sitting on the floor. She finally glances down at him, deadpan, and says, "You okay?" Natural kitchen light, handheld phone shake, realistic skin and fabric, no text, no music.
+```
