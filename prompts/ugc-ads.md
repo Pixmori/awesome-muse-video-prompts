@@ -6,12 +6,12 @@ Selfie-style product testimonial prompts.
 
 By [@gokayfem](https://x.com/gokayfem/status/2133503846487846987) — 30s, vertical 9:16.
 
-```
-30-second vertical 9:16 photorealistic UGC product ad
-
 <img src="../assets/gokayfem-interview.png" width="480" alt="Still from @gokayfem's video">
 
-_Still from the original post by [@gokayfem](https://x.com/gokayfem/status/2133503846487846987); watch the full video there._, filmed selfie-style in a bathroom with soft morning light. A woman in her early 30s holds a skincare serum bottle close to the camera. 0-6s: She says, 'Okay, I've been using this for two weeks.' 6-18s: She applies a drop to her cheek and rubs it in, showing the texture and shine on real skin. 18-30s: She smiles and says, 'My skin honestly feels smoother. Link is below if you want to try it.' Natural facial expressions, visible pores, realistic hand and finger movement, no subtitles, no watermark, no beauty filter.
+_Still from the original post by [@gokayfem](https://x.com/gokayfem/status/2133503846487846987); watch the full video there._
+
+```
+30-second vertical 9:16 photorealistic UGC product ad, filmed selfie-style in a bathroom with soft morning light. A woman in her early 30s holds a skincare serum bottle close to the camera. 0-6s: She says, 'Okay, I've been using this for two weeks.' 6-18s: She applies a drop to her cheek and rubs it in, showing the texture and shine on real skin. 18-30s: She smiles and says, 'My skin honestly feels smoother. Link is below if you want to try it.' Natural facial expressions, visible pores, realistic hand and finger movement, no subtitles, no watermark, no beauty filter.
 ```
 
 ## Car testimonial UGC (swap the product)
