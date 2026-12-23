@@ -7,8 +7,8 @@
 *Real people. Real skin. Real dialogue. One prompt, one take.*
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Prompts](https://img.shields.io/badge/prompts-18-blue)
-![Authors](https://img.shields.io/badge/authors-10-green)
+![Prompts](https://img.shields.io/badge/prompts-22-blue)
+![Authors](https://img.shields.io/badge/authors-13-green)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -31,16 +31,16 @@ Meta's **Muse Video 2** (released December 16, 2026) generates 4–30 second cli
 
 This collection gathers the **complete, copy-paste-ready prompts** that creators are publicly sharing on X, each one verified against the original post, credited to its author, and paired with a still from the resulting video so you can see what it actually produces before you run it.
 
-**18 prompts · 10 authors · updated daily** — English and Chinese posts alike.
+**22 prompts · 13 authors · updated daily** — English and Chinese posts alike.
 
 ## 📂 Categories
 
 | Category | What's inside | Prompts |
 |---|---|---|
-| 🛍️ [UGC Ads](prompts/ugc-ads.md) | Selfie-style product testimonials that sell: skincare, hair care, coffee, foundation | 8 |
-| 🏠 [Lifestyle & Vlog](prompts/lifestyle-vlog.md) | Morning routines, food creators, dating vlogs, family comedy | 4 |
-| 👗 [Fashion & Dance](prompts/fashion-dance.md) | Try-ons, luxury outerwear, dance routines | 3 |
-| 🎭 [Drama & Interview](prompts/drama-interview.md) | Café mini-dramas, street interviews, casting auditions | 3 |
+| 🛍️ [UGC Ads](prompts/ugc-ads.md) | Selfie-style product testimonials that sell: skincare, hair care, coffee, foundation | 9 |
+| 🏠 [Lifestyle & Vlog](prompts/lifestyle-vlog.md) | Morning routines, food creators, dating vlogs, family comedy | 5 |
+| 👗 [Fashion & Dance](prompts/fashion-dance.md) | Try-ons, luxury outerwear, dance routines | 4 |
+| 🎭 [Drama & Interview](prompts/drama-interview.md) | Café mini-dramas, street interviews, casting auditions | 4 |
 
 ## ⭐ Start here
 
