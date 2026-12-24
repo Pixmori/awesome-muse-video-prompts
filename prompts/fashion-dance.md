@@ -51,3 +51,23 @@ _Still from the original post by [@heiwwwwww](https://x.com/heiwwwwww/status/213
 ```
 Use the supplied still as the precise opening frame: an extreme close-up of a young ancient-Chinese woman in a snowy pine forest — jet-black hair combed smooth with a white jade hairpin and gold tassel ornament, pale luminous skin with a few snowflakes melting on her cheek, amber-brown eyes glistening, soft rose-red lips slightly parted, one slender hand raised to her cheek, deep crimson embroidered robe with white fur-trimmed cuffs, snow-covered pine trunks blurred behind her. Vertical composition, cinematic shallow depth of field, cold blue-white winter light with a faint warm rim light on her hair. She holds still for a beat, breath visible in the cold air, then slowly lowers her hand and turns her head over her shoulder toward camera, eyes meeting the lens; as she turns, the falling snow swirls around her in a gentle spiral, her long black hair and red sleeve flowing in slow motion, snowflakes catching the light like tiny crystals. Camera slowly pulls back from extreme close-up to a medium shot, revealing more of the snowy pine forest and her full crimson robe, while she completes a slow graceful turn, skirt and sleeves billowing, snow spiraling upward around her like winter turning with her. Photorealistic skin texture, individual snowflakes, realistic fabric embroidery and fur trim, natural hair movement, no beauty filter, no AI gloss, no morphing, consistent face and outfit throughout. She speaks softly in Mandarin, gentle and wistful, close to the microphone: "六百年了，这场雪……还是当年的样子。" Burned-in white Chinese subtitles with subtle shadow at the bottom matching the line exactly. Audio: quiet winter forest ambience, soft wind through pines, faint crunch of snow, delicate guzheng notes in the background, clear soft female voice, perfect lip sync. No logos, no watermarks, no extra text.
 ```
+
+## Men's fashion lookbook (three looks, graphic overlays)
+
+By [@rovvmut_](https://x.com/rovvmut_/status/2135012923999506702) — 15s high-fashion lookbook, same model across three outfits with animated editorial graphic overlays.
+
+<img src="../assets/rovvmut-mens-lookbook.jpg" width="480" alt="Still from @rovvmut_'s video">
+
+_Still from the original post by [@rovvmut_](https://x.com/rovvmut_/status/2135012923999506702); watch the full video there._
+
+```
+15-second high-fashion lookbook video with animated graphic design overlays. Same man throughout: man in his mid-30s with dark hair, well groomed beard and mustache, black rectangular sunglasses, confident expression with occasional slight smile. Minimalist studio, seamless background, soft directional light, subtle floor reflection, photorealistic, cinematic, 35mm.
+
+0–5s Look 01: charcoal oversized suit, hands in pockets, slow dolly-in. Background deep charcoal. Animated overlay: large white "01" slides in from left, "FASHION LOOKBOOK" types on above, thin white lines draw across frame, small barcode graphic bottom-left, tiny "PARIS MILAN LONDON" text.
+
+5–10s Look 02: black leather jacket over white t-shirt, black trousers, one hand adjusting jacket, slight head turn to camera. Background warm beige. Overlay wipes to "02", "STREET EDIT" types on, circular outline draws around him, small "SS26 COLLECTION" text, plus-sign markers animate at corners.
+
+10–15s Look 03: cream knit sweater, tailored dark trousers, arms crossed, slow orbit camera move. Background soft sage green. Overlay transitions to "03", "SOFT TAILORING" types on, dotted grid fades in, thin frame border draws around edges, small "NEW SEASON" tag bottom-right.
+
+Smooth match-cut transitions between looks, graphic elements animate in sync with cuts, editorial magazine aesthetic, ultra detailed fabric texture, no dialogue, no watermark.
+```

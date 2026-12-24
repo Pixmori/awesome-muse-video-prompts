@@ -91,3 +91,27 @@ AUDIO: Natural party ambience, soft background chatter, clinking glasses, gentle
 
 RULES: Photorealistic, consistent faces and outfits across all shots, natural hand anatomy, the lip balm tube is plain and unbranded with no logo or readable text, no watermarks, no extra text besides the subtitles, no morphing, no distorted faces, no cartoon look. Must look like a real scene from a television drama series.
 ```
+
+## Sci-fi interrogation scene (first-frame reference)
+
+By [@maxescu](https://x.com/maxescu/status/2135663948833685577) — Midjourney V9 still, Muse Video 2 performance. 25s multi-shot scene built from one film frame.
+
+<img src="../assets/maxescu-interrogation.jpg" width="270" alt="Still from @maxescu's video">
+
+_Still from the original post by [@maxescu](https://x.com/maxescu/status/2135663948833685577); watch the full video there._
+
+```
+Image 1 is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. A multi-shot sequence of a cinematic sci-fi interrogation scene: a rain-soaked captured commander in a black high-collar uniform stands in a dark hangar facing his interrogator, a woman in a black uniform seen from behind and in profile. He speaks with a calm, defiant expression, rain dripping from his face. Cut to her close-up as she questions him sharply, then back to his reaction as anger breaks through. End on a wide shot of the two figures facing each other, soldiers watching in the background, dramatic teal lighting, shallow depth of field, photorealistic.
+```
+
+## Sci-fi confrontation — relieved of command (first-frame reference)
+
+By [@maxescu](https://x.com/maxescu/status/2135865930135777384) — Midjourney V9 still to Muse Video 2, precise directing from one frame. 25s.
+
+<img src="../assets/maxescu-relieved-of-command.jpg" width="270" alt="Still from @maxescu's video">
+
+_Still from the original post by [@maxescu](https://x.com/maxescu/status/2135865930135777384); watch the full video there._
+
+```
+[Image 1] is a frame from a feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, place, light and colour. A multi-shot sequence of a cinematic sci-fi confrontation: a young woman officer in a black high-collar uniform stands face to face with an older grey-bearded commander in a dark hangar, her hand on the insignia on his shoulder. She removes the insignia slowly, speaks coldly, telling him he is relieved of command. Cut to his stunned, humiliated reaction, then to her turning away. Soldiers watch silently in the background. Dramatic teal lighting, shallow depth of field, photorealistic, emotional acting.
+```
