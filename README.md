@@ -7,8 +7,8 @@
 *Real people. Real skin. Real dialogue. One prompt, one take.*
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Prompts](https://img.shields.io/badge/prompts-22-blue)
-![Authors](https://img.shields.io/badge/authors-13-green)
+![Prompts](https://img.shields.io/badge/prompts-25-blue)
+![Authors](https://img.shields.io/badge/authors-15-green)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -31,7 +31,7 @@ Meta's **Muse Video 2** (released December 16, 2026) generates 4–30 second cli
 
 This collection gathers the **complete, copy-paste-ready prompts** that creators are publicly sharing on X, each one verified against the original post, credited to its author, and paired with a still from the resulting video so you can see what it actually produces before you run it.
 
-**22 prompts · 13 authors · updated daily** — English and Chinese posts alike.
+**25 prompts · 15 authors · updated daily** — English and Chinese posts alike.
 
 ## 📂 Categories
 
@@ -39,8 +39,8 @@ This collection gathers the **complete, copy-paste-ready prompts** that creators
 |---|---|---|
 | 🛍️ [UGC Ads](prompts/ugc-ads.md) | Selfie-style product testimonials that sell: skincare, hair care, coffee, foundation | 9 |
 | 🏠 [Lifestyle & Vlog](prompts/lifestyle-vlog.md) | Morning routines, food creators, dating vlogs, family comedy | 5 |
-| 👗 [Fashion & Dance](prompts/fashion-dance.md) | Try-ons, luxury outerwear, dance routines | 4 |
-| 🎭 [Drama & Interview](prompts/drama-interview.md) | Café mini-dramas, street interviews, casting auditions | 4 |
+| 👗 [Fashion & Dance](prompts/fashion-dance.md) | Try-ons, luxury outerwear, dance routines | 5 |
+| 🎭 [Drama & Interview](prompts/drama-interview.md) | Café mini-dramas, street interviews, casting auditions | 6 |
 
 ## ⭐ Start here
 
